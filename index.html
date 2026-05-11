@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pharma Medicals | The Future of Healthcare</title>
+    <meta name="description" content="Pharma Medicals provides premium healthcare solutions, online medicine ordering, and expert medical support.">
+    <link rel="stylesheet" href="css/style.css">
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header class="header" id="header">
+        <div class="container flex justify-between items-center" style="height: 60px;">
+            <a href="#hero" class="logo">
+                <ion-icon name="medkit"></ion-icon>
+                PharmaMedicals.
+            </a>
+            <nav class="nav-links">
+                <a href="#portfolio">Portfolio</a>
+                <a href="#ordering">Medicines</a>
+                <a href="#support">Support</a>
+            </nav>
+            <div class="cart-trigger" id="cart-trigger">
+                <ion-icon name="bag-outline"></ion-icon>
+                <span class="cart-count" id="cart-count">0</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="container reveal">
+            <h1>Healthcare.<br>Redesigned.</h1>
+            <p style="font-size: 1.5rem; max-width: 600px; margin: 0 auto 2rem;">Experience the most advanced online pharmacy. Premium medicines, expert portfolio, and unparalleled support.</p>
+            <div class="flex justify-center gap-1">
+                <a href="#ordering" class="btn btn-primary">Shop Medicines</a>
+                <a href="#portfolio" class="btn btn-secondary">Explore Portfolio</a>
+            </div>
+            <div class="hero-media reveal reveal-delay-1"></div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="section section-dark text-center">
+        <div class="container">
+            <h2 class="reveal">Our Portfolio. Pro level care.</h2>
+            <p class="reveal reveal-delay-1" style="color: #86868b; font-size: 1.25rem; max-width: 700px; margin: 0 auto 4rem;">We partner with world-class facilities and top-tier professionals to bring you an unmatched standard of medical excellence.</p>
+            
+            <div class="bento-grid container-large">
+                <div class="bento-card large reveal">
+                    <div style="text-align: left;">
+                        <ion-icon name="shield-checkmark" style="font-size: 3rem; color: var(--color-surface); background: var(--color-secondary); border-radius: 12px; padding: 10px; margin-bottom: 1rem;"></ion-icon>
+                        <h3 style="color: var(--color-primary); font-size: 2.5rem;">Certified Excellence.</h3>
+                        <p>Fully licensed by global health authorities. We guarantee the authenticity and quality of every single product.</p>
+                    </div>
+                </div>
+                <div class="bento-card reveal reveal-delay-1">
+                    <div style="text-align: left;">
+                        <ion-icon name="speedometer-outline" style="font-size: 2.5rem; margin-bottom: 1rem; color: var(--color-secondary);"></ion-icon>
+                        <h3 style="color: var(--color-primary);">Lightning Fast.</h3>
+                        <p>Our logistics network is optimized for speed. Get your critical medicines delivered in record time.</p>
+                    </div>
+                </div>
+                <div class="bento-card reveal reveal-delay-2">
+                    <div style="text-align: left;">
+                        <ion-icon name="people-outline" style="font-size: 2.5rem; margin-bottom: 1rem; color: var(--color-secondary);"></ion-icon>
+                        <h3 style="color: var(--color-primary);">Expert Network.</h3>
+                        <p>Backed by a portfolio of over 500+ certified doctors and pharmacists ready to assist you.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Medicine Details & Ordering -->
+    <section id="ordering" class="section">
+        <div class="container">
+            <div class="text-center reveal" style="margin-bottom: 6rem;">
+                <h2>Pro Medicines. Pure performance.</h2>
+                <p style="font-size: 1.25rem;">Discover our curated selection of premium healthcare products.</p>
+            </div>
+
+            <div class="product-showcase">
+                <!-- Product 1 -->
+                <div class="product-row reveal">
+                    <div class="product-image-container">
+                        <img src="assets/med_1.png" alt="Premium Vitamins Plus">
+                    </div>
+                    <div>
+                        <h3 style="font-size: 3rem;">Premium Vitamins Plus.</h3>
+                        <p style="font-size: 1.2rem; margin-bottom: 2rem;">The ultimate daily essential. Engineered for maximum absorption, delivering peak energy and immunity support throughout your day.</p>
+                        <div class="flex items-center gap-2">
+                            <span style="font-size: 2rem; font-weight: 600; color: var(--color-primary);">$24.99</span>
+                            <button class="btn btn-primary add-to-cart" data-id="1" data-title="Premium Vitamins Plus" data-price="24.99" data-img="assets/med_1.png">
+                                Add to Bag
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-row reveal">
+                    <div class="product-image-container">
+                        <img src="assets/med_1.png" alt="Neuro Boost" style="filter: hue-rotate(180deg);">
+                    </div>
+                    <div>
+                        <h3 style="font-size: 3rem;">Neuro Boost Pro.</h3>
+                        <p style="font-size: 1.2rem; margin-bottom: 2rem;">Advanced cognitive support. Formulated with clinical-grade nootropics to enhance focus, memory, and mental clarity.</p>
+                        <div class="flex items-center gap-2">
+                            <span style="font-size: 2rem; font-weight: 600; color: var(--color-primary);">$35.50</span>
+                            <button class="btn btn-primary add-to-cart" data-id="2" data-title="Neuro Boost Pro" data-price="35.50" data-img="assets/med_1.png">
+                                Add to Bag
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Support Section -->
+    <section id="support" class="section" style="background-color: #fff; border-top: 1px solid var(--color-border);">
+        <div class="container reveal">
+            <div class="text-center" style="margin-bottom: 4rem;">
+                <h2>We're here to help.</h2>
+                <p style="font-size: 1.25rem;">Get the support you need, exactly when you need it.</p>
+            </div>
+
+            <div class="bento-grid">
+                <div style="padding: 2rem;">
+                    <h3 style="margin-bottom: 2rem;">Common Questions</h3>
+                    <div style="margin-bottom: 1.5rem; border-bottom: 1px solid var(--color-border); padding-bottom: 1.5rem;">
+                        <h4 style="font-size: 1.2rem; margin-bottom: 0.5rem;">How fast is delivery?</h4>
+                        <p style="margin: 0;">We offer next-day delivery on all premium orders placed before 2 PM.</p>
+                    </div>
+                    <div style="margin-bottom: 1.5rem; border-bottom: 1px solid var(--color-border); padding-bottom: 1.5rem;">
+                        <h4 style="font-size: 1.2rem; margin-bottom: 0.5rem;">Are medicines authentic?</h4>
+                        <p style="margin: 0;">Yes. Every product is sourced directly from certified manufacturers.</p>
+                    </div>
+                    <div>
+                        <h4 style="font-size: 1.2rem; margin-bottom: 0.5rem;">Return policy?</h4>
+                        <p style="margin: 0;">Unopened OTC products can be returned within 14 days.</p>
+                    </div>
+                </div>
+                
+                <div style="background: var(--color-bg); padding: 3rem; border-radius: var(--radius-lg);">
+                    <h3 style="margin-bottom: 1.5rem;">Contact Us</h3>
+                    <form onsubmit="event.preventDefault(); alert('Message sent. We will contact you soon.');">
+                        <input type="text" class="form-control" placeholder="Name" required>
+                        <input type="email" class="form-control" placeholder="Email" required>
+                        <textarea class="form-control" rows="4" placeholder="Message" required style="resize: none;"></textarea>
+                        <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 1rem;">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer style="background-color: var(--color-bg); padding: 3rem 0; text-align: center; border-top: 1px solid var(--color-border);">
+        <div class="container">
+            <div class="logo justify-center" style="margin-bottom: 1rem;">
+                <ion-icon name="medkit"></ion-icon> PharmaMedicals.
+            </div>
+            <p style="font-size: 0.9rem; color: var(--color-text-light);">Copyright © 2026 Pharma Medicals Inc. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-overlay" id="cart-overlay"></div>
+    <div class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h2 style="margin: 0; font-size: 2rem;">Bag</h2>
+            <ion-icon name="close-outline" class="close-cart" id="close-cart"></ion-icon>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <!-- Injected via JS -->
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total</span>
+                <span id="cart-total-price">$0.00</span>
+            </div>
+            <button class="btn btn-primary" style="width: 100%;" onclick="alert('Proceeding to Apple Pay / Checkout...')">Check Out</button>
+        </div>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
